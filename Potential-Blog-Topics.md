@@ -1,4 +1,4 @@
-## Tutorial about building and serving ember out of rails /public?
+### Tutorial about building and serving ember out of rails /public?
 Notes from exchange on slack,
 
 eric [1:12 PM] @ryan: https://github.com/LaunchAcademy/rescue_mission/blob/master/Rakefile#L19-L41
